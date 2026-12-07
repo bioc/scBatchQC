@@ -1,7 +1,7 @@
 Package: scBatchQC
 Type: Package
 Title: Batch-Aware Cell Quality Control for Single-Cell RNA-seq
-Version: 1.1.0
+Version: 1.1.1
 Authors@R: c(
     person("Subhadip", "Jana", role = c("aut", "cre"),
            email = "subhadipjana1409@gmail.com",
@@ -44,4 +44,4 @@ Suggests:
     withr
 VignetteBuilder: knitr
 Config/testthat/edition: 3
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
